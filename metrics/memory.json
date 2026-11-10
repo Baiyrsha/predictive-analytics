@@ -1,0 +1,12 @@
+{
+  "platform": "macOS Apple Silicon, CPU-only",
+  "measurement": "/usr/bin/time -l, maximum resident set size",
+  "training_peak_rss_bytes": 373325824,
+  "training_peak_rss_mib": 356.03,
+  "shap_peak_rss_bytes": 408748032,
+  "shap_peak_rss_mib": 389.81,
+  "streamlit_full_app_peak_rss_bytes": 427491328,
+  "streamlit_full_app_peak_rss_mib": 407.69,
+  "streamlit_server_idle_rss_mib": 64.17,
+  "streamlit_health": "ok"
+}

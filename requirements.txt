@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+
+shap==0.45.1
+fairlearn==0.10.0
+streamlit==1.40.2
+matplotlib==3.9.2
+joblib==1.4.2
+psutil==6.1.0
+pytest==8.3.4

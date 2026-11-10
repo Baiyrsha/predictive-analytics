@@ -1,0 +1,26 @@
+# Системные и IDE-файлы
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.cache/
+
+# Сырые и промежуточные данные
+data/raw/adult.data
+data/raw/adult.test
+data/raw/adult.names
+data/processed.csv
+
+# Генерируемые артефакты
+model/model.pkl
+model/test_predictions.csv
+analysis/shap_global.png
+analysis/shap_local.png
+analysis/shap_values.json
+metrics/eval.json
+metrics/fairness.json
